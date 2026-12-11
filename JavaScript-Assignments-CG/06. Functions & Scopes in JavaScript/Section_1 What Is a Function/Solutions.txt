@@ -1,0 +1,36 @@
+1. Why do we use functions instead of writing the same code again and again?
+
+Functions allow us to reuse a block of code multiple times without rewriting it. For example, instead of writing a welcome message repeatedly, we can create a function that displays the message and call it whenever needed.
+
+2. List any four advantages of functions.
+- Code Reusability: The same code can be used multiple times without rewriting it.
+- Readability: Functions make programs cleaner and easier to understand.
+- Easy Debugging: Functions help identify and fix errors in specific parts of a program.
+- Easy Maintenance: Changes can be made in one place instead of updating the same code everywhere.
+3. Imagine you have to display a welcome message at 6 different places in your program. How will a function help you here?
+
+We can create a function that displays the welcome message and call it at six different places. This reduces code repetition and allows us to change the message by modifying the function only once.
+
+4. Show the same code written twice without a function and once with a function.
+
+Without a function:
+
+console.log("Welcome!");
+console.log("Welcome!");
+
+With a function:
+
+function welcome() 
+
+welcome();
+welcome();
+
+Both approaches produce the same output, but using a function avoids repeating the actual logic.
+
+5. Give one real-life analogy that explains the idea of a function.
+
+A washing machine is a real-life example of a function. We provide dirty clothes as input, the machine performs a predefined washing process, and we receive clean clothes as output. Similarly, a function performs a specific task whenever it is called.
+
+6. Why do functions make debugging easier?
+
+Functions divide a large program into smaller blocks of code. This makes it easier to locate, test, and fix errors without checking the entire program.
