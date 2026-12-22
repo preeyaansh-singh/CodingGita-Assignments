@@ -1,0 +1,26 @@
+Q11. Output
+Welcome Rohan
+Good Morning Meera
+
+
+Q12. Output
+50
+80
+25
+
+
+Q13. Output
+20500
+22500
+22000
+
+
+Q14. Output
+300
+600
+
+
+Q15. Output
+Asha is learning Python at ABC College
+Kabir is learning Java at ABC College
+Neha is learning C++ at XYZ Institute
