@@ -1,0 +1,13 @@
+Q16. Output
+Arjun
+18
+B.Tech
+
+
+Q17. Output
+14
+20
+
+
+Q18. Output
+Payable amount: 550
