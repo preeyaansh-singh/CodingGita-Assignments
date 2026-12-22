@@ -1,0 +1,30 @@
+Q1. Output
+
+Name: Riya
+Age: 19
+Name: Aman
+Age: 20
+
+
+Q2. Output
+
+Answer: 20
+12
+
+
+Q3. Output
+
+Function completed
+
+
+Q4. Output
+
+25
+35
+
+
+Q5. Output
+
+15
+20
+35
