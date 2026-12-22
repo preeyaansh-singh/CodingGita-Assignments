@@ -1,0 +1,25 @@
+Q6. Output
+Bill 1: 150
+Bill 2: 80
+Total: 230
+
+
+Q7. Output
+16
+
+
+Q8. Output
+Area: 24
+Perimeter: 20
+
+
+Q9. Output
+Discount: 50.0
+Final price: 450.0
+Double discount: 100.0
+
+
+Q10. Output
+12
+First result: None
+Second result: 12
