@@ -1,0 +1,73 @@
+Practical Questions
+1. Local variable city inside showCity
+JavaScript
+function showCity() {
+  let city = "Ahmedabad";
+  console.log("Inside function:", city);
+}
+
+showCity();
+console.log("Outside function:", city);
+Output:
+
+Plaintext
+Inside function: Ahmedabad
+ReferenceError: city is not defined
+What happens: The function prints Ahmedabad without any issue. When you try to print city outside the function, JavaScript throws a ReferenceError because city is local to showCity and does not exist outside it.
+
+2. Global variable trainer and displayTrainer
+JavaScript
+let trainer = "CodingGita Mentor";
+
+function displayTrainer() {
+  console.log("Inside function:", trainer);
+}
+
+displayTrainer();
+console.log("Outside function:", trainer);
+Output:
+
+Plaintext
+Inside function: CodingGita Mentor
+Outside function: CodingGita Mentor
+What happens: Because trainer is declared in the global scope (outside any function), both the function and the code outside the function can access and print it.
+
+3. Local variable value inside demoScope
+JavaScript
+function demoScope() {
+  let value = 50;
+  console.log("Inside function:", value);
+}
+
+demoScope();
+console.log("Outside function:", value);
+Output:
+
+Plaintext
+Inside function: 50
+ReferenceError: value is not defined
+Explanation: Variables declared with let, const, or var inside a function belong to that function's local scope. They are created when the function starts running and destroyed once it finishes. Trying to access value outside demoScope results in a ReferenceError because it is out of scope and invisible to the rest of the program.
+
+Theory Questions
+4. Why does JavaScript restrict function variables to local scope?
+JavaScript uses function scope (and block scope) to isolate variables inside the functions where they are needed. This helps in writing better programs because it:
+
+Prevents naming conflicts: Different functions can use common variable names like count, result, or temp without accidentally overwriting each other's data.
+
+Reduces bugs: Other parts of the code cannot unexpectedly modify a function's internal variables, making code easier to debug and predict.
+
+Saves memory: Local variables are automatically cleared from memory (garbage collected) once the function finishes executing.
+
+5. What happens when a global and a local variable have the same name?
+The function will use the local variable. This concept is called variable shadowing. When JavaScript looks up a variable name inside a function, it checks the local scope first; if it finds a match there, it stops searching and uses the local one, leaving the global variable untouched.
+
+JavaScript
+let name = "Global";
+
+function test() {
+  let name = "Local";
+  console.log(name); // Prints "Local"
+}
+
+test();
+console.log(name); // Prints "Global"
